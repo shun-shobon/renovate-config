@@ -13,7 +13,7 @@
 	},
 	"devDependencies": {
 		"oxfmt": "0.81.0",
-		"renovate": "44.264.1"
+		"renovate": "45.24.4"
 	},
 	"packageManager": "pnpm@12.27.0"
 }
