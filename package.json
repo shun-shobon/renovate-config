@@ -15,5 +15,5 @@
 		"oxfmt": "0.83.0",
 		"renovate": "44.264.1"
 	},
-	"packageManager": "pnpm@12.29.0"
+	"packageManager": "pnpm@12.30.1"
 }
